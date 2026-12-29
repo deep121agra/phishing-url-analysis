@@ -1,0 +1,11 @@
+label,sign,percent
+phishing,Login or bank word,19.6
+safe,Login or bank word,1.1
+phishing,Very long random code,9.6
+safe,Very long random code,0.4
+phishing,Fake brand name,3.5
+safe,Fake brand name,0.0
+phishing,Field like email or token,3.1
+safe,Field like email or token,0.1
+phishing,IP address as the name,2.2
+safe,IP address as the name,0.0

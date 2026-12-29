@@ -1,0 +1,4 @@
+method,phishing_caught_pct,correct_alarm_pct,safe_wrongly_flagged_pct
+Simple rule,30.1,91.1,3.0
+Logistic Regression,58.6,81.8,13.1
+XGBoost,59.1,82.3,12.8

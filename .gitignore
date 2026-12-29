@@ -1,0 +1,12 @@
+# Never publish real phishing links
+data/
+*.db
+
+# My private notes
+PROJECT_EXPLAINED*.md
+
+# Not needed on GitHub
+env/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,4 @@
+priority,phishing,safe,phishing_pct
+1. Check first (both say yes),1415,120,92.2
+2. Check next (one says yes),960,402,70.5
+3. No signs found,1621,3436,32.1

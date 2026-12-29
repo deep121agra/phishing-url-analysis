@@ -1,0 +1,6 @@
+pandas
+tldextract
+scikit-learn
+xgboost
+matplotlib
+jupyter
